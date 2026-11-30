@@ -1,49 +1,39 @@
-2026-11-26 20:33:03,670 - INFO - --- INIZIO RACCOLTA NOTIZIE DAI FEED RSS (PARALLELA CON TIMEOUT) ---
-2026-11-26 20:33:06,029 - INFO - --- RACCOLTA COMPLETATA: 445 notizie trovate ---
-2026-11-26 20:33:06,029 - INFO - --- FASE 1: GENERAZIONE MASTER PLAN ---
-2026-11-26 20:33:06,031 - INFO - [Master Plan] Chiamata Gemini (gemini-3.8-flash) - Tentativo 1/2...
-2026-11-26 20:33:06,044 - INFO - AFC is enabled with max remote calls: 10.
-2026-11-26 20:33:06,948 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 503 Service Unavailable"
-2026-11-26 20:33:06,951 - WARNING - [Master Plan] Errore con gemini-3.8-flash (Tentativo 1/2): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-2026-11-26 20:33:06,951 - INFO - Attesa di 10s prima di riprovare...
-2026-11-26 20:33:16,951 - INFO - [Master Plan] Chiamata Gemini (gemini-3.8-flash) - Tentativo 2/2...
-2026-11-26 20:33:16,951 - INFO - AFC is enabled with max remote calls: 10.
-2026-11-26 20:34:27,481 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 503 Service Unavailable"
-2026-11-26 20:34:27,482 - WARNING - [Master Plan] Errore con gemini-3.8-flash (Tentativo 2/2): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-2026-11-26 20:34:27,482 - INFO - Attesa di 20s prima di riprovare...
-2026-11-26 20:34:47,482 - INFO - [Master Plan] Chiamata Gemini (gemini-flash-latest) - Tentativo 1/2...
-2026-11-26 20:34:47,482 - INFO - AFC is enabled with max remote calls: 10.
-2026-11-26 20:34:47,624 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-flash-latest:generateContent "HTTP/1.1 404 Not Found"
-2026-11-26 20:34:47,625 - WARNING - [Master Plan] Errore con gemini-flash-latest (Tentativo 1/2): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
-2026-11-26 20:34:47,625 - INFO - Modello gemini-flash-latest non disponibile/compatibile, passo subito al modello successivo.
-2026-11-26 20:34:47,625 - INFO - [Master Plan] Chiamata Gemini (gemini-3.7-flash) - Tentativo 1/2...
-2026-11-26 20:34:47,625 - INFO - AFC is enabled with max remote calls: 10.
-2026-11-26 20:34:47,786 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.7-flash:generateContent "HTTP/1.1 429 Too Many Requests"
-2026-11-26 20:34:47,787 - WARNING - [Master Plan] Errore con gemini-3.7-flash (Tentativo 1/2): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Q
-2026-11-26 20:34:47,787 - INFO - Quota giornaliera (20 RPD) esaurita per gemini-3.7-flash, passo immediatamente al modello successivo.
-2026-11-26 20:34:47,787 - INFO - [Master Plan] Chiamata Gemini (gemini-3.6-flash) - Tentativo 1/2...
-2026-11-26 20:34:47,787 - INFO - AFC is enabled with max remote calls: 10.
-2026-11-26 20:38:13,724 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.6-flash:generateContent "HTTP/1.1 503 Service Unavailable"
-2026-11-26 20:38:13,724 - WARNING - [Master Plan] Errore con gemini-3.6-flash (Tentativo 1/2): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-2026-11-26 20:38:13,725 - INFO - Attesa di 10s prima di riprovare...
-2026-11-26 20:38:23,725 - INFO - [Master Plan] Chiamata Gemini (gemini-3.6-flash) - Tentativo 2/2...
-2026-11-26 20:38:23,725 - INFO - AFC is enabled with max remote calls: 10.
-2026-11-26 20:38:28,534 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.6-flash:generateContent "HTTP/1.1 503 Service Unavailable"
-2026-11-26 20:38:28,535 - WARNING - [Master Plan] Errore con gemini-3.6-flash (Tentativo 2/2): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-2026-11-26 20:38:28,535 - INFO - Attesa di 20s prima di riprovare...
-2026-11-26 20:38:48,535 - INFO - [Master Plan] Chiamata Gemini (gemini-3.5-flash) - Tentativo 1/2...
-2026-11-26 20:38:48,536 - INFO - AFC is enabled with max remote calls: 10.
-2026-11-26 20:40:16,646 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
-2026-11-26 20:40:16,647 - WARNING - [Master Plan] Errore con gemini-3.5-flash (Tentativo 1/2): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-2026-11-26 20:40:16,647 - INFO - Attesa di 10s prima di riprovare...
-2026-11-26 20:40:26,647 - INFO - [Master Plan] Chiamata Gemini (gemini-3.5-flash) - Tentativo 2/2...
-2026-11-26 20:40:26,647 - INFO - AFC is enabled with max remote calls: 10.
-2026-11-26 20:41:03,588 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
-2026-11-26 20:41:03,588 - WARNING - [Master Plan] Errore con gemini-3.5-flash (Tentativo 2/2): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-2026-11-26 20:41:03,588 - INFO - Attesa di 20s prima di riprovare...
-2026-11-26 20:41:23,588 - INFO - [Master Plan] Chiamata Gemini (gemini-flash-lite-latest) - Tentativo 1/2...
-2026-11-26 20:41:23,589 - INFO - AFC is enabled with max remote calls: 10.
-2026-11-26 20:41:23,739 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 404 Not Found"
-2026-11-26 20:41:23,740 - WARNING - [Master Plan] Errore con gemini-flash-lite-latest (Tentativo 1/2): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-lite-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
-2026-11-26 20:41:23,740 - INFO - Modello gemini-flash-lite-latest non disponibile/compatibile, passo subito al modello successivo.
-2026-11-26 20:41:23,740 - ERROR - Failed to generate Master Plan: Tutti i modelli hanno fallito per Master Plan. Ultimo errore: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-lite-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-11-30 20:16:39,746 - INFO - --- INIZIO RACCOLTA NOTIZIE DAI FEED RSS (PARALLELA CON TIMEOUT) ---
+2026-11-30 20:16:41,071 - INFO - --- RACCOLTA COMPLETATA: 416 notizie trovate ---
+2026-11-30 20:16:41,071 - INFO - --- FASE 1: GENERAZIONE MASTER PLAN ---
+2026-11-30 20:16:41,073 - INFO - [Master Plan] Chiamata Gemini (gemini-3.8-flash) - Tentativo 1/2...
+2026-11-30 20:16:41,082 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-30 20:16:41,230 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-11-30 20:16:41,231 - WARNING - [Master Plan] Errore con gemini-3.8-flash (Tentativo 1/2): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Q
+2026-11-30 20:16:41,231 - INFO - Quota giornaliera (20 RPD) esaurita per gemini-3.8-flash, passo immediatamente al modello successivo.
+2026-11-30 20:16:41,231 - INFO - [Master Plan] Chiamata Gemini (gemini-flash-latest) - Tentativo 1/2...
+2026-11-30 20:16:41,231 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-30 20:16:41,308 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-flash-latest:generateContent "HTTP/1.1 404 Not Found"
+2026-11-30 20:16:41,308 - WARNING - [Master Plan] Errore con gemini-flash-latest (Tentativo 1/2): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-11-30 20:16:41,308 - INFO - Modello gemini-flash-latest non disponibile/compatibile, passo subito al modello successivo.
+2026-11-30 20:16:41,308 - INFO - [Master Plan] Chiamata Gemini (gemini-3.7-flash) - Tentativo 1/2...
+2026-11-30 20:16:41,309 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-30 20:16:41,418 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.7-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-11-30 20:16:41,419 - WARNING - [Master Plan] Errore con gemini-3.7-flash (Tentativo 1/2): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Q
+2026-11-30 20:16:41,419 - INFO - Quota giornaliera (20 RPD) esaurita per gemini-3.7-flash, passo immediatamente al modello successivo.
+2026-11-30 20:16:41,419 - INFO - [Master Plan] Chiamata Gemini (gemini-3.6-flash) - Tentativo 1/2...
+2026-11-30 20:16:41,419 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-30 20:16:41,504 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.6-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-11-30 20:16:41,505 - WARNING - [Master Plan] Errore con gemini-3.6-flash (Tentativo 1/2): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Q
+2026-11-30 20:16:41,505 - INFO - Quota giornaliera (20 RPD) esaurita per gemini-3.6-flash, passo immediatamente al modello successivo.
+2026-11-30 20:16:41,505 - INFO - [Master Plan] Chiamata Gemini (gemini-3.5-flash) - Tentativo 1/2...
+2026-11-30 20:16:41,505 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-30 20:18:47,158 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-30 20:18:47,159 - WARNING - [Master Plan] Errore con gemini-3.5-flash (Tentativo 1/2): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-11-30 20:18:47,159 - INFO - Attesa di 10s prima di riprovare...
+2026-11-30 20:18:57,159 - INFO - [Master Plan] Chiamata Gemini (gemini-3.5-flash) - Tentativo 2/2...
+2026-11-30 20:18:57,159 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-30 20:18:59,085 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-30 20:18:59,086 - WARNING - [Master Plan] Errore con gemini-3.5-flash (Tentativo 2/2): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-11-30 20:18:59,086 - INFO - Attesa di 20s prima di riprovare...
+2026-11-30 20:19:19,086 - INFO - [Master Plan] Chiamata Gemini (gemini-flash-lite-latest) - Tentativo 1/2...
+2026-11-30 20:19:19,086 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-30 20:19:19,183 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 404 Not Found"
+2026-11-30 20:19:19,184 - WARNING - [Master Plan] Errore con gemini-flash-lite-latest (Tentativo 1/2): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-lite-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-11-30 20:19:19,184 - INFO - Modello gemini-flash-lite-latest non disponibile/compatibile, passo subito al modello successivo.
+2026-11-30 20:19:19,184 - ERROR - Failed to generate Master Plan: Tutti i modelli hanno fallito per Master Plan. Ultimo errore: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-lite-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
